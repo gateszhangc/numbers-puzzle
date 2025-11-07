@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Profile - Numbers Puzzle</title>
+    <meta name="description" content="View your numbers puzzle profile, statistics, and personal records. Track your progress and achievements in the puzzle game.">
+    <meta name="keywords" content="numbers puzzle profile, player statistics, puzzle achievements, personal records">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourdomain.com/profile.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Your Profile - Numbers Puzzle">
+    <meta property="og:description" content="Track your numbers puzzle progress and achievements.">
+    <meta property="og:image" content="https://yourdomain.com/assets/images/profile-preview.jpg">
+    <meta property="og:url" content="https://yourdomain.com/profile.html">
+    <meta property="og:type" content="website">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h1><a href="/" aria-label="Numbers Puzzle Home">Numbers Puzzle</a></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="game.html">Play Game</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="profile.html" aria-current="page">Profile</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Profile</li>
+        </ol>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main profile-main">
+        <div class="container">
+            <h2 class="page-title">Your Profile</h2>
+            
+            <!-- Profile Section -->
+            <section class="profile-section">
+                <div class="profile-header">
+                    <div class="profile-avatar">
+                        <div class="avatar-placeholder">👤</div>
+                    </div>
+                    <div class="profile-info">
+                        <h3>Guest Player</h3>
+                        <p>Start playing to track your progress and achievements!</p>
+                        <button class="btn btn-primary" id="register-btn">Create Account</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Statistics Section -->
+            <section class="profile-section">
+                <h3>📊 Your Statistics</h3>
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">12</div>
+                        <div class="stat-label">Games Played</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">3:45</div>
+                        <div class="stat-label">Best Time</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">#1,234</div>
+                        <div class="stat-label">Global Rank</div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">8</div>
+                        <div class="stat-label">Perfect Games</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Personal Records -->
+            <section class="profile-section">
+                <h3>🏆 Personal Records</h3>
+                <div class="records-table">
+                    <div class="record-row">
+                        <span class="difficulty">Easy (3x3)</span>
+                        <span class="best-time">2:15</span>
+                        <span class="games-played">5 games</span>
+                    </div>
+                    <div class="record-row">
+                        <span class="difficulty">Medium (4x4)</span>
+                        <span class="best-time">3:45</span>
+                        <span class="games-played">4 games</span>
+                    </div>
+                    <div class="record-row">
+                        <span class="difficulty">Hard (5x5)</span>
+                        <span class="best-time">--:--</span>
+                        <span class="games-played">3 games</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Games -->
+            <section class="profile-section">
+                <h3>🎮 Recent Games</h3>
+                <div class="recent-games-list">
+                    <div class="game-item">
+                        <span class="game-difficulty">Medium</span>
+                        <span class="game-time">3:45</span>
+                        <span class="game-date">Today</span>
+                        <span class="game-status success">Completed</span>
+                    </div>
+                    <div class="game-item">
+                        <span class="game-difficulty">Easy</span>
+                        <span class="game-time">2:15</span>
+                        <span class="game-date">Yesterday</span>
+                        <span class="game-status success">Completed</span>
+                    </div>
+                    <div class="game-item">
+                        <span class="game-difficulty">Hard</span>
+                        <span class="game-time">--:--</span>
+                        <span class="game-date">2 days ago</span>
+                        <span class="game-status incomplete">In Progress</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="game.html">Play Game</a></li>
+                        <li><a href="leaderboard.html">Leaderboard</a></li>
+                        <li><a href="help.html">How to Play</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Numbers Puzzle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+    <script src="js/user.js"></script>
+</body>
+</html>

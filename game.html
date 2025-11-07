@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Play Numbers Puzzle Game - Free Online Number Puzzle</title>
+    <meta name="description" content="Play numbers puzzle game online! Choose difficulty level, solve logic puzzles, and compete on the leaderboard. Free number puzzle game with instant play.">
+    <meta name="keywords" content="play numbers puzzle, number puzzle game online, solve numbers puzzle, puzzle game difficulty">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourdomain.com/game.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Play Numbers Puzzle Game - Free Online Number Puzzle">
+    <meta property="og:description" content="Challenge yourself with our numbers puzzle game!">
+    <meta property="og:image" content="https://yourdomain.com/assets/images/game-preview.jpg">
+    <meta property="og:url" content="https://yourdomain.com/game.html">
+    <meta property="og:type" content="website">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/game.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h1><a href="/" aria-label="Numbers Puzzle Home">Numbers Puzzle</a></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="game.html" aria-current="page">Play Game</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Play Game</li>
+        </ol>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main game-main">
+        <div class="container">
+            <!-- Game Setup Section -->
+            <section class="game-setup" id="game-setup">
+                <h2 class="section-title">Choose Your Difficulty</h2>
+                <div class="difficulty-selection">
+                    <button class="difficulty-btn" data-difficulty="easy" data-size="3">
+                        <h3>Easy</h3>
+                        <p>3x3 Grid</p>
+                        <span class="difficulty-time">~2-5 min</span>
+                    </button>
+                    <button class="difficulty-btn" data-difficulty="medium" data-size="4">
+                        <h3>Medium</h3>
+                        <p>4x4 Grid</p>
+                        <span class="difficulty-time">~5-15 min</span>
+                    </button>
+                    <button class="difficulty-btn" data-difficulty="hard" data-size="5">
+                        <h3>Hard</h3>
+                        <p>5x5 Grid</p>
+                        <span class="difficulty-time">~15-30 min</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Game Area -->
+            <section class="game-area hidden" id="game-area">
+                <!-- Game Header -->
+                <div class="game-header">
+                    <div class="game-info">
+                        <h2 id="game-title">Numbers Puzzle Game</h2>
+                        <div class="game-stats">
+                            <div class="stat">
+                                <span class="stat-label">Time:</span>
+                                <span id="game-timer">00:00</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Difficulty:</span>
+                                <span id="game-difficulty">Medium</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-label">Progress:</span>
+                                <span id="game-progress">0%</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="game-controls">
+                        <button id="new-game-btn" class="btn btn-secondary">New Game</button>
+                        <button id="pause-btn" class="btn btn-secondary">Pause</button>
+                        <button id="hint-btn" class="btn btn-outline">Hint</button>
+                    </div>
+                </div>
+
+                <!-- Game Board -->
+                <div class="game-board-container">
+                    <div class="game-board" id="game-board" role="grid" aria-label="Numbers puzzle grid">
+                        <!-- Game grid will be generated here -->
+                    </div>
+                </div>
+
+                <!-- Number Palette -->
+                <div class="number-palette" id="number-palette" role="group" aria-label="Number selection">
+                    <button class="number-btn" data-number="1">1</button>
+                    <button class="number-btn" data-number="2">2</button>
+                    <button class="number-btn" data-number="3">3</button>
+                    <button class="number-btn" data-number="4">4</button>
+                    <button class="number-btn" data-number="5">5</button>
+                    <button class="number-btn" data-number="6">6</button>
+                    <button class="number-btn" data-number="7">7</button>
+                    <button class="number-btn" data-number="8">8</button>
+                    <button class="number-btn" data-number="9">9</button>
+                    <button class="number-btn erase-btn" data-number="erase">⌫</button>
+                </div>
+
+                <!-- Game Actions -->
+                <div class="game-actions">
+                    <button id="check-solution-btn" class="btn btn-primary">Check Solution</button>
+                    <button id="give-up-btn" class="btn btn-outline">Give Up</button>
+                </div>
+            </section>
+
+            <!-- Game Completed Modal -->
+            <div class="modal hidden" id="completion-modal">
+                <div class="modal-content">
+                    <h3>🎉 Congratulations!</h3>
+                    <p>You've completed the puzzle!</p>
+                    <div class="completion-stats">
+                        <div class="stat">
+                            <span class="stat-label">Time Taken:</span>
+                            <span id="final-time">00:00</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Difficulty:</span>
+                            <span id="final-difficulty">Medium</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-label">Your Rank:</span>
+                            <span id="player-rank">#5</span>
+                        </div>
+                    </div>
+                    <div class="modal-actions">
+                        <button id="save-score-btn" class="btn btn-primary">Save Score</button>
+                        <button id="play-again-btn" class="btn btn-secondary">Play Again</button>
+                        <button id="share-score-btn" class="btn btn-outline">Share Score</button>
+                        <button id="close-modal-btn" class="btn btn-outline">Close</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Game Statistics Sidebar -->
+            <aside class="game-sidebar">
+                <div class="personal-records">
+                    <h4>Your Records</h4>
+                    <div class="record">
+                        <span class="record-difficulty">Easy:</span>
+                        <span class="record-time" id="easy-record">--:--</span>
+                    </div>
+                    <div class="record">
+                        <span class="record-difficulty">Medium:</span>
+                        <span class="record-time" id="medium-record">--:--</span>
+                    </div>
+                    <div class="record">
+                        <span class="record-difficulty">Hard:</span>
+                        <span class="record-time" id="hard-record">--:--</span>
+                    </div>
+                </div>
+                
+                <div class="recent-games">
+                    <h4>Recent Games</h4>
+                    <div class="recent-game">
+                        <span>Medium - 5:23</span>
+                        <span class="game-date">Today</span>
+                    </div>
+                    <div class="recent-game">
+                        <span>Easy - 2:15</span>
+                        <span class="game-date">Yesterday</span>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="game.html">Play Game</a></li>
+                        <li><a href="leaderboard.html">Leaderboard</a></li>
+                        <li><a href="help.html">How to Play</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Game Info</h4>
+                    <ul>
+                        <li><a href="help.html">Rules</a></li>
+                        <li><a href="help.html">Tips & Strategies</a></li>
+                        <li><a href="help.html">FAQ</a></li>
+                        <li><a href="profile.html">Your Profile</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Numbers Puzzle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/utils.js"></script>
+    <script src="js/game.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

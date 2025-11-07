@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numbers Puzzle Leaderboard - Top Players Worldwide</title>
+    <meta name="description" content="View the numbers puzzle leaderboard! See top players, fastest completion times, and compete with puzzle enthusiasts worldwide. Rankings by difficulty level.">
+    <meta name="keywords" content="numbers puzzle leaderboard, top puzzle players, puzzle game rankings, fastest times">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://yourdomain.com/leaderboard.html">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Numbers Puzzle Leaderboard - Top Players Worldwide">
+    <meta property="og:description" content="See who's dominating the numbers puzzle leaderboard!">
+    <meta property="og:image" content="https://yourdomain.com/assets/images/leaderboard-preview.jpg">
+    <meta property="og:url" content="https://yourdomain.com/leaderboard.html">
+    <meta property="og:type" content="website">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+</head>
+<body>
+    <!-- Skip to main content for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav" role="navigation" aria-label="Main navigation">
+            <div class="nav-container">
+                <div class="nav-brand">
+                    <h1><a href="/" aria-label="Numbers Puzzle Home">Numbers Puzzle</a></h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="/">Home</a></li>
+                    <li><a href="game.html">Play Game</a></li>
+                    <li><a href="leaderboard.html" aria-current="page">Leaderboard</a></li>
+                    <li><a href="help.html">Help</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="profile.html">Profile</a></li>
+                </ul>
+                <button class="nav-toggle" aria-label="Toggle navigation menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Breadcrumb Navigation -->
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Leaderboard</li>
+        </ol>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="main-content" class="main leaderboard-main">
+        <div class="container">
+            <h2 class="page-title">Global Leaderboard</h2>
+            <p class="page-description">Compete with puzzle enthusiasts worldwide and see where you rank among the best numbers puzzle solvers.</p>
+
+            <!-- Your Rank Card -->
+            <div class="your-rank-card">
+                <h3>Your Current Rank</h3>
+                <div class="your-rank">
+                    <div class="rank-info">
+                        <span class="rank-number">#1,234</span>
+                        <span class="rank-difficulty">Medium</span>
+                    </div>
+                    <div class="rank-time">3:45</div>
+                    <button class="btn btn-outline">Improve Your Rank</button>
+                </div>
+            </div>
+
+            <!-- Leaderboard Table -->
+            <div class="leaderboard-container">
+                <div class="leaderboard-header">
+                    <h3>Top Players - Medium Difficulty</h3>
+                    <div class="leaderboard-controls">
+                        <button class="btn btn-secondary" id="refresh-leaderboard">Refresh</button>
+                    </div>
+                </div>
+
+                <div class="leaderboard-table">
+                    <div class="table-header">
+                        <div class="col-rank">Rank</div>
+                        <div class="col-player">Player</div>
+                        <div class="col-time">Best Time</div>
+                        <div class="col-games">Games</div>
+                    </div>
+                    
+                    <div class="table-body">
+                        <div class="table-row top-player">
+                            <div class="col-rank">🥇 1</div>
+                            <div class="col-player">
+                                <span class="player-name">PuzzleMaster2024</span>
+                                <span class="player-country">🇺🇸</span>
+                            </div>
+                            <div class="col-time">2:18</div>
+                            <div class="col-games">156</div>
+                        </div>
+                        
+                        <div class="table-row top-player">
+                            <div class="col-rank">🥈 2</div>
+                            <div class="col-player">
+                                <span class="player-name">LogicPro</span>
+                                <span class="player-country">🇬🇧</span>
+                            </div>
+                            <div class="col-time">2:24</div>
+                            <div class="col-games">203</div>
+                        </div>
+                        
+                        <div class="table-row top-player">
+                            <div class="col-rank">🥉 3</div>
+                            <div class="col-player">
+                                <span class="player-name">NumberNinja</span>
+                                <span class="player-country">🇨🇦</span>
+                            </div>
+                            <div class="col-time">2:31</div>
+                            <div class="col-games">89</div>
+                        </div>
+                        
+                        <div class="table-row your-entry">
+                            <div class="col-rank">1,234</div>
+                            <div class="col-player">
+                                <span class="player-name">You</span>
+                                <span class="player-badge">YOU</span>
+                            </div>
+                            <div class="col-time">3:45</div>
+                            <div class="col-games">12</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="game.html">Play Game</a></li>
+                        <li><a href="leaderboard.html">Leaderboard</a></li>
+                        <li><a href="help.html">How to Play</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Numbers Puzzle. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js"></script>
+</body>
+</html>
